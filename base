@@ -1,0 +1,78 @@
+{
+    "bands": [
+        {
+            "filter": 0,
+            "freq": 31,
+            "gain": 1.7,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 62,
+            "gain": 0.8,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 125,
+            "gain": -0.4,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 250,
+            "gain": -1.4,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 500,
+            "gain": -1.7,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 1000,
+            "gain": -1.6,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 2000,
+            "gain": 5.09,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 4000,
+            "gain": -2,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 8000,
+            "gain": 0.5,
+            "on": 1,
+            "q": 0.2
+        },
+        {
+            "filter": 0,
+            "freq": 16000,
+            "gain": 2,
+            "on": 1,
+            "q": 0.2
+        }
+    ],
+    "description": "any description",
+    "device": "any device",
+    "name": "any name",
+    "pre_amp": 0
+}

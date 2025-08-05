@@ -1,0 +1,7 @@
+name: "any"
+device: "any"
+pre_amp: 0 # if --preamp is not specified, this will be the default value
+description: "any"
+q: 0.2 # ONLY available for 10 bands
+filter: 1 # setting all filters. ONLY available for 10 bands. 0 = low shelf, 1 = peaking, 2 = high.
+new_filename: "new_name" # if --output is not specified, this will be the name of the output file
